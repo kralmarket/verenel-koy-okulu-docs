@@ -1,0 +1,4 @@
+site_name: Verenel Derneği Bilgi Notları
+site_description: Verenel Derneği yurt içi çalışmaları, kamu yararı statüsü ve şeffaflık kayıtları hakkında kaynaklı Türkçe bilgi notları.
+nav:
+  - Köy Okulu Şenlikleri: index.md
